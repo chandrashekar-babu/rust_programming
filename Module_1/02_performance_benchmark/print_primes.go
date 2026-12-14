@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	NUM_SERIES  = 100_000_000
+	NUM_SERIES  = 10_000_000
 	NUM_THREADS = 4
 )
 

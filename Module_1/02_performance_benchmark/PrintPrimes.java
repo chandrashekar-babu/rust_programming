@@ -33,7 +33,7 @@ class PrimeTask implements Runnable {
 
 public class PrintPrimes {
 
-    private static final int NUM_SERIES = 100_000_000;
+    private static final int NUM_SERIES = 10_000_000;
     private static final int NUM_THREADS = 4;
 
     public static void main(String[] args) {
