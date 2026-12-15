@@ -23,10 +23,6 @@ fn main() {
         print!("{} ", number);  // 1, 2, 3, 4
     }
     
-    // Reverse range
-    for number in (1..4).rev() {
-        print!("{} ", number);  // 3, 2, 1
-    }
     println!("\nIterating over reverse range (1..4).rev():");
     for number in (1..4).rev() {
         print!("{} ", number);  // 3, 2, 1
@@ -39,10 +35,13 @@ fn main() {
     }
 
     println!("\nIterating over string without index:");
-    let s = "Hello!";
     for ch in s.chars() {
         print!("{} ", ch);
     }
+    //let s = "Hello!";
+    //for ch in s.chars() {
+    //    print!("{} ", ch);
+    //}
 
     println!("\nIterating over vector with reference:");
     let v = vec![1, 2, 3, 4, 5];
@@ -61,7 +60,7 @@ fn main() {
     }
 
     println!("\nIterating over vector with into_iter() and enumerate():");
-    for (index, element) in v.into_iter().enumerate() {
+    for (index, element) in v.into_iter().enumerate() { // Bug - needs fixing.
         print!("{}:{} ", index, element);
     }
 

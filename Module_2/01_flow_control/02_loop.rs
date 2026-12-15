@@ -1,8 +1,8 @@
 fn main() {
     // Basic loop example
-    loop { // Infinite loop, will run until explicitly broken
-        println!("Inside the loop");
-    }
+    //loop { // Infinite loop, will run until explicitly broken
+    //    println!("Inside the loop");
+    //}
     
     // Basic infinite loop
     loop {
@@ -17,9 +17,15 @@ fn main() {
     let result = loop {
         counter += 1;
         
+        if counter == 2 {
+            continue;
+        }
+        println!("Counter: {}", counter);
         if counter == 10 {
             break counter * 2;  // Returns value from loop
         }
+
+        
     };
     
     println!("Result: {}", result);  // 20

@@ -1,5 +1,5 @@
 fn main() {
-    let arr = [12, 45, 32, 78, 55, 43, 33, 47, 89, 15, 24, 72, 17];
+    let arr = [12, 45, 32, 78, -55, 43, 33, 47, 89, 15, 24, 72, 17];
 
     println!("{:?}", arr);
     println!("Length of array: {}", arr.len());
@@ -18,8 +18,8 @@ fn main() {
 
     println!("Reverse iterator: {:?}", arr.iter().rev());
     println!("Sum of elements: {}", arr.iter().sum::<i32>());
-    println!("Maximum element: {}", arr.iter().max().unwrap_or(&i32::MIN));
-    println!("Minimum element: {}", arr.iter().min().unwrap_or(&i32::MAX));
+    println!("Maximum element: {}", arr.iter().max().unwrap_or(&i32::MAX));
+    println!("Minimum element: {}", arr.iter().min().unwrap_or(&i32::MIN));
 
     arr.iter().for_each(|x| print!("{} ", x));
     println!();

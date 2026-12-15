@@ -9,7 +9,7 @@ fn main() {
     let s1 = String::from("hello");
     let s2 = s1;  // s1 is MOVED, no longer valid
     
-    // println!("{}", s1);  // COMPILE ERROR!
+    println!("{}", s1);  // COMPILE ERROR!
     println!("{}", s2);      // OK
     
     // What happens at end of scope?

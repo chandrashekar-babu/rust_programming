@@ -49,7 +49,7 @@ fn main() {
     // ERROR: Else is mandatory when using if as an expression
     // When using if as an expression, else is mandatory to ensure all branches return a value
     // For example, the following would cause a compile-time error:
-    // let incomplete = if number > 0 {
+    //let incomplete = if number > 0 {
     //     "positive"
-    // };
+    //};
 }
