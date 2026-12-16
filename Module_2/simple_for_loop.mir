@@ -1,0 +1,88 @@
+// WARNING: This output format is intended for human consumers only
+// and is subject to change without notice. Knock yourself out.
+// HINT: See also -Z dump-mir for MIR at specific points during compilation.
+fn main() -> () {
+    let mut _0: ();
+    let mut _1: std::ops::RangeInclusive<i32>;
+    let mut _2: std::ops::RangeInclusive<i32>;
+    let mut _3: std::ops::RangeInclusive<i32>;
+    let mut _4: std::option::Option<i32>;
+    let mut _5: &mut std::ops::RangeInclusive<i32>;
+    let mut _6: isize;
+    let _8: ();
+    let mut _9: std::fmt::Arguments<'_>;
+    let mut _11: &i32;
+    let mut _13: core::fmt::rt::Argument<'_>;
+    let mut _14: &[u8; 9];
+    let _15: &[core::fmt::rt::Argument<'_>; 1];
+    let mut _16: &i32;
+    scope 1 {
+        debug iter => _3;
+        let _7: i32;
+        scope 2 {
+            debug i => _7;
+            let _10: (&i32,);
+            scope 3 {
+                debug args => _10;
+                let _12: [core::fmt::rt::Argument<'_>; 1];
+                scope 4 {
+                    debug args => _12;
+                }
+            }
+        }
+    }
+
+    bb0: {
+        _2 = std::ops::RangeInclusive::<i32>::new(const 1_i32, const 5_i32) -> [return: bb1, unwind continue];
+    }
+
+    bb1: {
+        _1 = <std::ops::RangeInclusive<i32> as IntoIterator>::into_iter(move _2) -> [return: bb2, unwind continue];
+    }
+
+    bb2: {
+        _3 = move _1;
+        goto -> bb3;
+    }
+
+    bb3: {
+        _5 = &mut _3;
+        _4 = <std::ops::RangeInclusive<i32> as Iterator>::next(copy _5) -> [return: bb4, unwind continue];
+    }
+
+    bb4: {
+        _6 = discriminant(_4);
+        switchInt(move _6) -> [0: bb7, 1: bb6, otherwise: bb5];
+    }
+
+    bb5: {
+        unreachable;
+    }
+
+    bb6: {
+        _7 = copy ((_4 as Some).0: i32);
+        _11 = &_7;
+        _10 = (move _11,);
+        _16 = no_retag copy (_10.0: &i32);
+        _13 = core::fmt::rt::Argument::<'_>::new_display::<i32>(copy _16) -> [return: bb8, unwind continue];
+    }
+
+    bb7: {
+        return;
+    }
+
+    bb8: {
+        _12 = [move _13];
+        _14 = const b"\x04i = \xc0\x01\n\x00";
+        _15 = &_12;
+        _9 = Arguments::<'_>::new::<9, 1>(move _14, copy _15) -> [return: bb9, unwind continue];
+    }
+
+    bb9: {
+        _8 = std::io::_print(move _9) -> [return: bb3, unwind continue];
+    }
+}
+
+alloc1 (size: 9, align: 1) {
+    04 69 20 3d 20 c0 01 0a 00                      │ .i = ....
+}
