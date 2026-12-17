@@ -1,7 +1,7 @@
 fn testfn(a: &mut i32) {
     println!("a = {}", a);
     println!("a = {}", *a);
-    *a = 100;
+    a = 100;
 }
 
 fn main() {
