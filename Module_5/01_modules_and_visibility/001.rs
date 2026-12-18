@@ -23,7 +23,7 @@ mod math {
 // Using modules
 fn main() {
     // Private function - ERROR!
-    // let sum = math::add(5, 3);
+    //let sum = math::add(5, 3);
     
     // Public function - OK
     let product = math::multiply(5, 3);

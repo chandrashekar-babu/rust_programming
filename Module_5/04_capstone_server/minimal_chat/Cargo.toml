@@ -1,0 +1,9 @@
+[package]
+name = "minimal_chat"
+version = "0.1.0"
+edition = "2024"
+authors = ["Chandrashekar Babu <training@chandrashekar.info>"]
+description = "A minimal room-based TCP chat server and client"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
